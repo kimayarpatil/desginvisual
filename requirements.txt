@@ -1,0 +1,18 @@
+# ── Campus Navigation System ──
+# requirements.txt
+
+# Core ML
+scikit-learn==1.4.2
+numpy==1.26.4
+pandas==2.2.1
+joblib==1.4.0
+
+# Streamlit App
+streamlit==1.35.0
+streamlit-folium==0.20.0
+
+# Maps
+folium==0.16.0
+
+# Kaggle dataset download (optional)
+kaggle==1.6.14
